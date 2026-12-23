@@ -1,0 +1,39 @@
+DISCLAIMER - PLEASE READ BEFORE USING
+=====================================
+By downloading, installing or using this software you accept the following.
+If you do not accept it, do not use the software.
+
+1. NOT FINANCIAL ADVICE
+   This software is for information and education only. Nothing in it is financial,
+   investment or trading advice, or a recommendation to buy or sell anything. The author
+   is not acting as your broker, financial adviser or commodity trading advisor.
+
+2. TRADING RISK
+   Trading futures and options involves substantial risk of loss and is not suitable for
+   everyone. You can lose more than you deposit. Only trade with money you can afford to
+   lose. Past, simulated or replayed results do not guarantee future results.
+
+3. ESTIMATES, NOT FACTS
+   The levels are a model's estimates, based on assumptions about dealer positioning that
+   may be wrong. Data may be delayed, incomplete, incorrect or unavailable. Levels, labels,
+   colours and alerts may be wrong, late or missing. Check anything you rely on.
+
+4. NO WARRANTY
+   The software is provided "AS IS" and "AS AVAILABLE", without warranty of any kind,
+   express or implied, including merchantability, fitness for a particular purpose,
+   accuracy and non-infringement. No support or updates are promised.
+
+5. NO LIABILITY
+   To the fullest extent permitted by law, the author and contributors are not liable for
+   any claim, loss or damage arising from the software or its use, including trading
+   losses, lost profits, lost data, software or platform failures, and direct, indirect,
+   incidental or consequential damages, even if advised that they were possible.
+
+6. YOUR RESPONSIBILITY
+   You alone are responsible for your trading decisions, your accounts and API keys, any
+   changes you make to the code, and following the terms of your data providers and broker
+   and the laws that apply to you.
+
+7. NO AFFILIATION
+   This project is not affiliated with, endorsed by or sponsored by NinjaTrader, Cboe,
+   Charles Schwab, CME Group or S&P. Their names belong to their respective owners.
